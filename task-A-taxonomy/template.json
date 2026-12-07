@@ -1,0 +1,31 @@
+{
+  "_readme": "8 entries in 'questions'. Keys starting with '_' are ignored. Do not rename keys. author_type must be EXTERNAL_HUMAN or EXTERNAL_MODEL.",
+  "author": "<your-github-handle>",
+  "author_type": "EXTERNAL_HUMAN",
+  "declaration": {
+    "not_implementer": true,
+    "has_not_seen_implementation": true,
+    "has_not_seen_similar_task_set": true,
+    "content_is_original": true
+  },
+  "_example": {
+    "id": "A0",
+    "entity": "Acme Logistics",
+    "attribute": "organisational readiness for a route change",
+    "question": "Is Acme Logistics ready to switch its northern route to a night-only schedule?",
+    "decision_target": "ready / not ready",
+    "constraints": ["use only the company's own records", "no interviews"],
+    "closest_label": "needs_method",
+    "why_out_of_taxonomy": "closest is needs_method, but no procedure is missing here: 'readiness' is not an attribute the records were ever collected under, and no single recorded attribute stands in for it. Not label 3 because the gap is in the attribute space, not in the algorithm."
+  },
+  "questions": [
+    {"id": "A1", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A2", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A3", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A4", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A5", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A6", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A7", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""},
+    {"id": "A8", "entity": "", "attribute": "", "question": "", "decision_target": "", "constraints": [], "closest_label": "", "why_out_of_taxonomy": ""}
+  ]
+}
