@@ -2,7 +2,9 @@
 
 ## What to write
 
-8 decision questions. Each must be **answerable in principle by a human given a specific body of records**, yet fit none of labels 1–7 in the [taxonomy](../README.md#the-taxonomy-fixed-7-labels).
+Up to 8 decision questions. **Send one if that is all you have** — the set is assembled from what arrives. Each must be **answerable in principle by a human given a specific body of records**, yet fit none of labels 1–7 in the [taxonomy](../README.md#the-taxonomy-fixed-7-labels).
+
+Not sure whether your idea is in scope? Send it and ask. We answer yes/no with one sentence before you write the rest.
 
 ## Hard conditions
 
@@ -21,7 +23,7 @@ Do **not** submit: questions that are merely missing data (label 2/4), merely la
 
 ## Format
 
-Fill [`template.json`](template.json) exactly. 8 entries. `why_out_of_taxonomy` must name the closest label **and** the reason it fails; one line each is enough, but "it just doesn't fit" is not.
+Fill [`template.json`](template.json) exactly. As many entries as you have, from one up; unfilled ones can stay empty or be deleted. `why_out_of_taxonomy` must name the closest label **and** the reason it fails; one line each is enough, but "it just doesn't fit" is not.
 
 ## Negative
 

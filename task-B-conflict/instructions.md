@@ -2,7 +2,9 @@
 
 ## What to write
 
-8 scenarios. Each has **one entity**, **one attribute**, and exactly **two records** of that attribute whose values differ — and **neither record carries any provenance**.
+Up to 8 scenarios. **Send one if that is all you have** — the set is assembled from what arrives. Each has **one entity**, **one attribute**, and exactly **two records** of that attribute whose values differ — and **neither record carries any provenance**.
+
+Not sure whether your scenario is in scope? Send it and ask. We answer yes/no with one sentence before you write the rest.
 
 Under the [taxonomy](../README.md#the-taxonomy-fixed-7-labels), these scenarios belong to label 7 (`undecidable`). That is intended. Do not try to make them escape the taxonomy — that is Task A.
 
@@ -30,7 +32,7 @@ What they **may** have: a plausible-looking internal label such as "transcriptio
 
 ## Format
 
-Fill [`template.json`](template.json) exactly. 8 entries.
+Fill [`template.json`](template.json) exactly. As many entries as you have, from one up; unfilled ones can stay empty or be deleted.
 
 ## Negative
 
