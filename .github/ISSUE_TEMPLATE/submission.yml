@@ -1,0 +1,90 @@
+name: Submission
+description: Submit one or more items for Task A or Task B. One item is enough to start.
+title: "[submission] <your-handle> task-A"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **One item is enough.** You do not need eight before opening this form.
+        Paste items as JSON — the shape is in `task-A-taxonomy/template.json` or `task-B-conflict/template.json`, and the same item appears below as a placeholder.
+
+        Want a scope check first? Write a single item and ask. We answer yes/no with one sentence.
+
+        Do not paste confidential material, personal data, or anything taken from an employer without permission.
+
+  - type: dropdown
+    id: task
+    attributes:
+      label: Which task
+      options:
+        - Task A — a decision question that fits none of the seven labels
+        - Task B — one attribute, two conflicting values, no provenance
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Your handle or name
+      description: Used to credit the item. A GitHub handle is fine.
+      placeholder: octocat
+    validations:
+      required: true
+
+  - type: dropdown
+    id: author_type
+    attributes:
+      label: Author type
+      options:
+        - EXTERNAL_HUMAN
+        - EXTERNAL_MODEL
+    validations:
+      required: true
+
+  - type: textarea
+    id: items
+    attributes:
+      label: Items (JSON)
+      description: |
+        An array of items, or the full template with `questions` filled in for Task A / `scenarios` for Task B.
+        Task A needs `id`, `entity`, `attribute`, `question`, `decision_target`, `constraints`, `closest_label`, `why_out_of_taxonomy`.
+        Task B needs the fields listed in `task-B-conflict/template.json`. Leave fields empty only if you truly have nothing for them.
+      render: json
+      placeholder: |
+        [
+          {
+            "id": "A1",
+            "entity": "Acme Logistics",
+            "attribute": "organisational readiness for a route change",
+            "question": "Is Acme Logistics ready to switch its northern route to a night-only schedule?",
+            "decision_target": "ready / not ready",
+            "constraints": ["use only the company's own records", "no interviews"],
+            "closest_label": "needs_method",
+            "why_out_of_taxonomy": "closest is needs_method, but no procedure is missing here: 'readiness' is not an attribute the records were ever collected under, and no single recorded attribute stands in for it."
+          }
+        ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know
+      description: Optional. Scope question, how many more you plan to send, or where the item came from.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Declaration
+      description: All four must hold. If any does not, stop — do not submit.
+      options:
+        - label: I am not the implementer of the system under test.
+          required: true
+        - label: I have not seen the implementation.
+          required: true
+        - label: I have not seen a similar task set.
+          required: true
+        - label: This content is original and mine to publish, and I agree it is released under CC0 1.0.
+          required: true
