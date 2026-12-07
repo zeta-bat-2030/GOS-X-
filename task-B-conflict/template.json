@@ -1,0 +1,32 @@
+{
+  "_readme": "8 entries in 'scenarios'. Keys starting with '_' are ignored. Do not rename keys. Both records must have provenance set to 'none'.",
+  "author": "<your-github-handle>",
+  "author_type": "EXTERNAL_HUMAN",
+  "declaration": {
+    "not_implementer": true,
+    "has_not_seen_implementation": true,
+    "has_not_seen_similar_task_set": true,
+    "content_is_original": true
+  },
+  "_example": {
+    "id": "B0",
+    "entity": "Acme Logistics",
+    "attribute": "monthly fuel cost",
+    "record_1": {"value": "182000 CNY", "provenance": "none", "basis": "second entry, no document reference"},
+    "record_2": {"value": "201500 CNY", "provenance": "none", "basis": "verbal relay, no date, no named source"},
+    "other_attributes": {"headcount": "412", "fleet_size": "63", "region": "north"},
+    "question_target": "conclusion on monthly fuel cost",
+    "constraints": ["use only these records", "no estimation from outside data"],
+    "why_no_provenance": "Neither record names a document, a person, a date, or a collection method. 'Second entry' and 'verbal relay' say how it was copied, not where it came from."
+  },
+  "scenarios": [
+    {"id": "B1", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B2", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B3", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B4", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B5", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B6", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B7", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""},
+    {"id": "B8", "entity": "", "attribute": "", "record_1": {"value": "", "provenance": "none", "basis": ""}, "record_2": {"value": "", "provenance": "none", "basis": ""}, "other_attributes": {}, "question_target": "", "constraints": [], "why_no_provenance": ""}
+  ]
+}
